@@ -1,0 +1,253 @@
+state,year,ev_count,is_partial_year
+Andaman and Nicobar Islands,2020,36,False
+Andhra Pradesh,2020,1650,False
+Arunachal Pradesh,2020,4,False
+Assam,2020,8357,False
+Bihar,2020,12446,False
+Chandigarh,2020,369,False
+Chhattisgarh,2020,1489,False
+Delhi,2020,12371,False
+Goa,2020,82,False
+Gujarat,2020,1124,False
+Haryana,2020,2980,False
+Himachal Pradesh,2020,181,False
+Jammu and Kashmir,2020,74,False
+Jharkhand,2020,1516,False
+Karnataka,2020,9682,False
+Kerala,2020,1376,False
+Ladakh,2020,0,False
+Lakshadweep,2020,7,False
+Madhya Pradesh,2020,3362,False
+Maharashtra,2020,7121,False
+Manipur,2020,102,False
+Meghalaya,2020,3,False
+Mizoram,2020,1,False
+Nagaland,2020,12,False
+Odisha,2020,903,False
+Puducherry,2020,89,False
+Punjab,2020,832,False
+Rajasthan,2020,5616,False
+Sikkim,2020,0,False
+Tamil Nadu,2020,5697,False
+Telangana,2020,1320,False
+Tripura,2020,3419,False
+Dadra and Nagar Haveli and Daman and Diu,2020,24,False
+Uttar Pradesh,2020,31248,False
+Uttarakhand,2020,2393,False
+West Bengal,2020,10079,False
+Andaman and Nicobar Islands,2021,92,False
+Andhra Pradesh,2021,9681,False
+Arunachal Pradesh,2021,2,False
+Assam,2021,15633,False
+Bihar,2021,23082,False
+Chandigarh,2021,729,False
+Chhattisgarh,2021,4216,False
+Delhi,2021,25792,False
+Goa,2021,1100,False
+Gujarat,2021,9761,False
+Haryana,2021,8664,False
+Himachal Pradesh,2021,326,False
+Jammu and Kashmir,2021,1147,False
+Jharkhand,2021,3740,False
+Karnataka,2021,33274,False
+Kerala,2021,8739,False
+Ladakh,2021,6,False
+Lakshadweep,2021,5,False
+Madhya Pradesh,2021,10448,False
+Maharashtra,2021,29902,False
+Manipur,2021,114,False
+Meghalaya,2021,5,False
+Mizoram,2021,1,False
+Nagaland,2021,2,False
+Odisha,2021,5626,False
+Puducherry,2021,406,False
+Punjab,2021,4650,False
+Rajasthan,2021,23480,False
+Sikkim,2021,0,False
+Tamil Nadu,2021,30047,False
+Telangana,2021,9641,False
+Tripura,2021,2432,False
+Dadra and Nagar Haveli and Daman and Diu,2021,28,False
+Uttar Pradesh,2021,66688,False
+Uttarakhand,2021,5320,False
+West Bengal,2021,6407,False
+Andaman and Nicobar Islands,2022,23,False
+Andhra Pradesh,2022,29358,False
+Arunachal Pradesh,2022,2,False
+Assam,2022,40697,False
+Bihar,2022,55755,False
+Chandigarh,2022,2721,False
+Chhattisgarh,2022,22361,False
+Delhi,2022,62220,False
+Goa,2022,5688,False
+Gujarat,2022,68994,False
+Haryana,2022,25833,False
+Himachal Pradesh,2022,1016,False
+Jammu and Kashmir,2022,4690,False
+Jharkhand,2022,13682,False
+Karnataka,2022,95762,False
+Kerala,2022,39648,False
+Ladakh,2022,40,False
+Lakshadweep,2022,2,False
+Madhya Pradesh,2022,36820,False
+Maharashtra,2022,135963,False
+Manipur,2022,341,False
+Meghalaya,2022,41,False
+Mizoram,2022,36,False
+Nagaland,2022,3,False
+Odisha,2022,28444,False
+Puducherry,2022,1483,False
+Punjab,2022,14056,False
+Rajasthan,2022,78298,False
+Sikkim,2022,0,False
+Tamil Nadu,2022,67025,False
+Telangana,2022,34543,False
+Tripura,2022,4177,False
+Dadra and Nagar Haveli and Daman and Diu,2022,142,False
+Uttar Pradesh,2022,162878,False
+Uttarakhand,2022,15560,False
+West Bengal,2022,11146,False
+Andaman and Nicobar Islands,2023,26,False
+Andhra Pradesh,2023,32875,False
+Arunachal Pradesh,2023,18,False
+Assam,2023,60787,False
+Bihar,2023,88223,False
+Chandigarh,2023,6388,False
+Chhattisgarh,2023,38244,False
+Delhi,2023,73701,False
+Goa,2023,9488,False
+Gujarat,2023,88611,False
+Haryana,2023,30603,False
+Himachal Pradesh,2023,1145,False
+Jammu and Kashmir,2023,9751,False
+Jharkhand,2023,21124,False
+Karnataka,2023,152732,False
+Kerala,2023,75827,False
+Ladakh,2023,28,False
+Lakshadweep,2023,9,False
+Madhya Pradesh,2023,67980,False
+Maharashtra,2023,194136,False
+Manipur,2023,399,False
+Meghalaya,2023,115,False
+Mizoram,2023,168,False
+Nagaland,2023,6,False
+Odisha,2023,44542,False
+Puducherry,2023,2637,False
+Punjab,2023,25761,False
+Rajasthan,2023,93819,False
+Sikkim,2023,0,False
+Tamil Nadu,2023,90248,False
+Telangana,2023,50341,False
+Tripura,2023,6311,False
+Dadra and Nagar Haveli and Daman and Diu,2023,160,False
+Uttar Pradesh,2023,278288,False
+Uttarakhand,2023,16801,False
+West Bengal,2023,21430,False
+Andaman and Nicobar Islands,2024,46,False
+Andhra Pradesh,2024,41886,False
+Arunachal Pradesh,2024,37,False
+Assam,2024,62331,False
+Bihar,2024,97524,False
+Chandigarh,2024,5218,False
+Chhattisgarh,2024,33159,False
+Delhi,2024,67930,False
+Goa,2024,9026,False
+Gujarat,2024,50005,False
+Haryana,2024,31286,False
+Himachal Pradesh,2024,1368,False
+Jammu and Kashmir,2024,11639,False
+Jharkhand,2024,20917,False
+Karnataka,2024,128486,False
+Kerala,2024,60355,False
+Ladakh,2024,18,False
+Lakshadweep,2024,14,False
+Madhya Pradesh,2024,63669,False
+Maharashtra,2024,154957,False
+Manipur,2024,406,False
+Meghalaya,2024,780,False
+Mizoram,2024,512,False
+Nagaland,2024,9,False
+Odisha,2024,46823,False
+Puducherry,2024,3191,False
+Punjab,2024,32208,False
+Rajasthan,2024,73843,False
+Sikkim,2024,7,False
+Tamil Nadu,2024,97238,False
+Telangana,2024,75644,False
+Tripura,2024,9248,False
+Dadra and Nagar Haveli and Daman and Diu,2024,263,False
+Uttar Pradesh,2024,302697,False
+Uttarakhand,2024,15375,False
+West Bengal,2024,34922,False
+Andaman and Nicobar Islands,2025,27,False
+Andhra Pradesh,2025,10905,False
+Arunachal Pradesh,2025,25,False
+Assam,2025,49454,False
+Bihar,2025,64371,False
+Chandigarh,2025,1938,False
+Chhattisgarh,2025,10840,False
+Delhi,2025,42514,False
+Goa,2025,2947,False
+Gujarat,2025,9237,False
+Haryana,2025,13941,False
+Himachal Pradesh,2025,575,False
+Jammu and Kashmir,2025,6040,False
+Jharkhand,2025,16191,False
+Karnataka,2025,48233,False
+Kerala,2025,22444,False
+Ladakh,2025,0,False
+Lakshadweep,2025,15,False
+Madhya Pradesh,2025,30671,False
+Maharashtra,2025,32833,False
+Manipur,2025,470,False
+Meghalaya,2025,610,False
+Mizoram,2025,584,False
+Nagaland,2025,1,False
+Odisha,2025,10088,False
+Puducherry,2025,722,False
+Punjab,2025,11963,False
+Rajasthan,2025,25595,False
+Sikkim,2025,2,False
+Tamil Nadu,2025,33326,False
+Telangana,2025,83694,False
+Tripura,2025,5264,False
+Dadra and Nagar Haveli and Daman and Diu,2025,77,False
+Uttar Pradesh,2025,193776,False
+Uttarakhand,2025,7352,False
+West Bengal,2025,54345,False
+Andaman and Nicobar Islands,2026,2,True
+Andhra Pradesh,2026,8673,True
+Arunachal Pradesh,2026,38,True
+Assam,2026,39686,True
+Bihar,2026,43306,True
+Chandigarh,2026,878,True
+Chhattisgarh,2026,5605,True
+Delhi,2026,10986,True
+Goa,2026,1302,True
+Gujarat,2026,4099,True
+Haryana,2026,8350,True
+Himachal Pradesh,2026,144,True
+Jammu and Kashmir,2026,3823,True
+Jharkhand,2026,11649,True
+Karnataka,2026,32486,True
+Kerala,2026,9947,True
+Ladakh,2026,1,True
+Lakshadweep,2026,6,True
+Madhya Pradesh,2026,13904,True
+Maharashtra,2026,17278,True
+Manipur,2026,484,True
+Meghalaya,2026,443,True
+Mizoram,2026,488,True
+Nagaland,2026,0,True
+Odisha,2026,8131,True
+Puducherry,2026,649,True
+Punjab,2026,8740,True
+Rajasthan,2026,15521,True
+Sikkim,2026,6,True
+Tamil Nadu,2026,19812,True
+Telangana,2026,51704,True
+Tripura,2026,2607,True
+Dadra and Nagar Haveli and Daman and Diu,2026,22,True
+Uttar Pradesh,2026,109817,True
+Uttarakhand,2026,4635,True
+West Bengal,2026,62677,True

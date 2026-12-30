@@ -1,0 +1,217 @@
+state,stations_added,year,is_partial_year,cumulative_stations
+Andaman and Nicobar Islands,0,2021,False,0
+Andaman and Nicobar Islands,2,2022,False,2
+Andaman and Nicobar Islands,0,2023,False,2
+Andaman and Nicobar Islands,1,2024,False,3
+Andaman and Nicobar Islands,2,2025,False,5
+Andaman and Nicobar Islands,3,2026,True,8
+Andhra Pradesh,1,2021,False,1
+Andhra Pradesh,133,2022,False,134
+Andhra Pradesh,143,2023,False,277
+Andhra Pradesh,360,2024,False,637
+Andhra Pradesh,624,2025,False,1261
+Andhra Pradesh,123,2026,True,1384
+Arunachal Pradesh,2,2021,False,2
+Arunachal Pradesh,6,2022,False,8
+Arunachal Pradesh,23,2023,False,31
+Arunachal Pradesh,19,2024,False,50
+Arunachal Pradesh,6,2025,False,56
+Arunachal Pradesh,-1,2026,True,55
+Assam,7,2021,False,7
+Assam,39,2022,False,46
+Assam,119,2023,False,165
+Assam,186,2024,False,351
+Assam,173,2025,False,524
+Assam,2,2026,True,526
+Bihar,4,2021,False,4
+Bihar,66,2022,False,70
+Bihar,139,2023,False,209
+Bihar,179,2024,False,388
+Bihar,358,2025,False,746
+Bihar,16,2026,True,762
+Chandigarh,6,2021,False,6
+Chandigarh,4,2022,False,10
+Chandigarh,4,2023,False,14
+Chandigarh,1,2024,False,15
+Chandigarh,4,2025,False,19
+Chandigarh,5,2026,True,24
+Chhattisgarh,0,2021,False,0
+Chhattisgarh,68,2022,False,68
+Chhattisgarh,82,2023,False,150
+Chhattisgarh,187,2024,False,337
+Chhattisgarh,224,2025,False,561
+Chhattisgarh,46,2026,True,607
+Dadra and Nagar Haveli and Daman and Diu,0,2021,False,0
+Dadra and Nagar Haveli and Daman and Diu,1,2022,False,1
+Dadra and Nagar Haveli and Daman and Diu,5,2023,False,6
+Dadra and Nagar Haveli and Daman and Diu,4,2024,False,10
+Dadra and Nagar Haveli and Daman and Diu,5,2025,False,15
+Dadra and Nagar Haveli and Daman and Diu,3,2026,True,18
+Delhi,35,2021,False,35
+Delhi,37,2022,False,72
+Delhi,58,2023,False,130
+Delhi,100,2024,False,230
+Delhi,344,2025,False,574
+Delhi,79,2026,True,653
+Goa,8,2021,False,8
+Goa,19,2022,False,27
+Goa,6,2023,False,33
+Goa,22,2024,False,55
+Goa,14,2025,False,69
+Goa,18,2026,True,87
+Gujarat,11,2021,False,11
+Gujarat,146,2022,False,157
+Gujarat,334,2023,False,491
+Gujarat,343,2024,False,834
+Gujarat,574,2025,False,1408
+Gujarat,80,2026,True,1488
+Haryana,26,2021,False,26
+Haryana,115,2022,False,141
+Haryana,205,2023,False,346
+Haryana,344,2024,False,690
+Haryana,674,2025,False,1364
+Haryana,23,2026,True,1387
+Himachal Pradesh,7,2021,False,7
+Himachal Pradesh,10,2022,False,17
+Himachal Pradesh,37,2023,False,54
+Himachal Pradesh,54,2024,False,108
+Himachal Pradesh,80,2025,False,188
+Himachal Pradesh,2,2026,True,190
+Jammu and Kashmir,0,2021,False,0
+Jammu and Kashmir,22,2022,False,22
+Jammu and Kashmir,65,2023,False,87
+Jammu and Kashmir,53,2024,False,140
+Jammu and Kashmir,95,2025,False,235
+Jammu and Kashmir,-15,2026,True,220
+Jharkhand,4,2021,False,4
+Jharkhand,44,2022,False,48
+Jharkhand,73,2023,False,121
+Jharkhand,91,2024,False,212
+Jharkhand,196,2025,False,408
+Jharkhand,19,2026,True,427
+Karnataka,36,2021,False,36
+Karnataka,153,2022,False,189
+Karnataka,542,2023,False,731
+Karnataka,478,2024,False,1209
+Karnataka,1034,2025,False,2243
+Karnataka,157,2026,True,2400
+Kerala,19,2021,False,19
+Kerala,67,2022,False,86
+Kerala,154,2023,False,240
+Kerala,265,2024,False,505
+Kerala,415,2025,False,920
+Kerala,56,2026,True,976
+Ladakh,0,2021,False,0
+Ladakh,2,2022,False,2
+Ladakh,0,2023,False,2
+Ladakh,0,2024,False,2
+Ladakh,19,2025,False,21
+Ladakh,3,2026,True,24
+Lakshadweep,0,2021,False,0
+Lakshadweep,1,2022,False,1
+Lakshadweep,0,2023,False,1
+Lakshadweep,0,2024,False,1
+Lakshadweep,0,2025,False,1
+Lakshadweep,0,2026,True,1
+Madhya Pradesh,10,2021,False,10
+Madhya Pradesh,149,2022,False,159
+Madhya Pradesh,181,2023,False,340
+Madhya Pradesh,512,2024,False,852
+Madhya Pradesh,421,2025,False,1273
+Madhya Pradesh,144,2026,True,1417
+Maharashtra,9,2021,False,9
+Maharashtra,129,2022,False,138
+Maharashtra,465,2023,False,603
+Maharashtra,517,2024,False,1120
+Maharashtra,957,2025,False,2077
+Maharashtra,166,2026,True,2243
+Manipur,1,2021,False,1
+Manipur,15,2022,False,16
+Manipur,17,2023,False,33
+Manipur,19,2024,False,52
+Manipur,19,2025,False,71
+Manipur,0,2026,True,71
+Meghalaya,1,2021,False,1
+Meghalaya,7,2022,False,8
+Meghalaya,19,2023,False,27
+Meghalaya,14,2024,False,41
+Meghalaya,38,2025,False,79
+Meghalaya,1,2026,True,80
+Mizoram,0,2021,False,0
+Mizoram,0,2022,False,0
+Mizoram,2,2023,False,2
+Mizoram,11,2024,False,13
+Mizoram,16,2025,False,29
+Mizoram,1,2026,True,30
+Nagaland,2,2021,False,2
+Nagaland,4,2022,False,6
+Nagaland,8,2023,False,14
+Nagaland,22,2024,False,36
+Nagaland,17,2025,False,53
+Nagaland,0,2026,True,53
+Odisha,0,2021,False,0
+Odisha,90,2022,False,90
+Odisha,121,2023,False,211
+Odisha,268,2024,False,479
+Odisha,257,2025,False,736
+Odisha,30,2026,True,766
+Puducherry,0,2021,False,0
+Puducherry,4,2022,False,4
+Puducherry,7,2023,False,11
+Puducherry,16,2024,False,27
+Puducherry,27,2025,False,54
+Puducherry,4,2026,True,58
+Punjab,7,2021,False,7
+Punjab,95,2022,False,102
+Punjab,197,2023,False,299
+Punjab,267,2024,False,566
+Punjab,558,2025,False,1124
+Punjab,41,2026,True,1165
+Rajasthan,47,2021,False,47
+Rajasthan,201,2022,False,248
+Rajasthan,314,2023,False,562
+Rajasthan,622,2024,False,1184
+Rajasthan,681,2025,False,1865
+Rajasthan,120,2026,True,1985
+Sikkim,0,2021,False,0
+Sikkim,0,2022,False,0
+Sikkim,2,2023,False,2
+Sikkim,10,2024,False,12
+Sikkim,1,2025,False,13
+Sikkim,0,2026,True,13
+Tamil Nadu,21,2021,False,21
+Tamil Nadu,187,2022,False,208
+Tamil Nadu,257,2023,False,465
+Tamil Nadu,702,2024,False,1167
+Tamil Nadu,1064,2025,False,2231
+Tamil Nadu,55,2026,True,2286
+Telangana,24,2021,False,24
+Telangana,98,2022,False,122
+Telangana,155,2023,False,277
+Telangana,380,2024,False,657
+Telangana,730,2025,False,1387
+Telangana,137,2026,True,1524
+Tripura,2,2021,False,2
+Tripura,13,2022,False,15
+Tripura,16,2023,False,31
+Tripura,24,2024,False,55
+Tripura,8,2025,False,63
+Tripura,0,2026,True,63
+Uttar Pradesh,19,2021,False,19
+Uttar Pradesh,252,2022,False,271
+Uttar Pradesh,649,2023,False,920
+Uttar Pradesh,1159,2024,False,2079
+Uttar Pradesh,1034,2025,False,3113
+Uttar Pradesh,171,2026,True,3284
+Uttarakhand,5,2021,False,5
+Uttarakhand,24,2022,False,29
+Uttarakhand,43,2023,False,72
+Uttarakhand,93,2024,False,165
+Uttarakhand,81,2025,False,246
+Uttarakhand,8,2026,True,254
+West Bengal,0,2021,False,0
+West Bengal,141,2022,False,141
+West Bengal,216,2023,False,357
+West Bengal,326,2024,False,683
+West Bengal,496,2025,False,1179
+West Bengal,29,2026,True,1208
