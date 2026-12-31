@@ -32,8 +32,6 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 image_path = BASE_DIR / "ev_photo.jpg"
-st.write("Image path:", image_path)
-st.write("Image exists:", image_path.exists())
 
 if os.path.exists(image_path):
     with open(image_path, "rb") as f:
