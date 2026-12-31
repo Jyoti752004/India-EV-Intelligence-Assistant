@@ -360,6 +360,13 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+st.markdown("""
+    <style>
+        [data-testid="stSidebarNav"] {
+            display: none;
+        }
+    </style>
+""", unsafe_allow_html=True)
 
 def render_auto_chart(df: pd.DataFrame):
     """Automatically select and display a suitable chart from SQL results."""
