@@ -525,6 +525,7 @@ with st.sidebar:
     st.divider()
     st.caption("India EV Intelligence Assistant")
 
+
 st.markdown("""
 <style>
 /* Green outline around generated SQL query */
