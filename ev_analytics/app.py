@@ -8,6 +8,12 @@ st.set_page_config(
     layout="wide"
 )
 
+st.markdown("""
+<style>
+[data-testid="stSidebar"] {display: none;}
+</style>
+""", unsafe_allow_html=True)
+
 def render_feature_card(icon, title, desc):
     st.markdown(f"""
     <div style="background:#EAF6F0; border:1px solid #C9E6D7; border-radius:10px; padding:20px; height:170px; display:flex; flex-direction:column; justify-content:flex-start;">
@@ -32,6 +38,8 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 image_path = BASE_DIR / "ev_photo.jpg"
+st.write("Image path:", image_path)
+st.write("Image exists:", image_path.exists())
 
 if os.path.exists(image_path):
     with open(image_path, "rb") as f:
