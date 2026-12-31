@@ -28,7 +28,13 @@ def render_step(number, text):
     """, unsafe_allow_html=True)
 
 # ---- Hero ----
-image_path = "ev_photo.jpg"
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+image_path = BASE_DIR / "ev_photo.jpg"
+st.write("Image path:", image_path)
+st.write("Image exists:", image_path.exists())
+
 if os.path.exists(image_path):
     with open(image_path, "rb") as f:
         img_b64 = base64.b64encode(f.read()).decode()
@@ -100,4 +106,6 @@ st.divider()
 # ---- Footer ----
 st.caption("Data: Vahan registrations & public EVPCS installations, 2020–2026 · PostgreSQL + Gemini 2.5 Flash")
 st.caption("India EV Adoption & Charging Infrastructure Gap Analytics — a portfolio data analytics project.")
-st.markdown("[View source on GitHub](https://github.com/your-username/your-repo-name)")
+st.markdown(
+    '[View source on GitHub](https://github.com/Jyoti752004/India-EV-Intelligence-Assistant)'
+)
