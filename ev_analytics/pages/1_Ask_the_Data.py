@@ -6,6 +6,7 @@ import pandas as pd
 from dotenv import load_dotenv
 from urllib.parse import quote_plus
 from sqlalchemy import create_engine
+from pathlib import Path
 import streamlit as st
 
 from langchain_community.utilities import SQLDatabase
@@ -13,17 +14,35 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 # ---- Load secrets from .env ----
+
 load_dotenv()
 
-db_user = os.getenv("DB_USER")
-db_password = quote_plus(os.getenv("DB_PASSWORD"))
-db_host = os.getenv("DB_HOST")
-db_port = os.getenv("DB_PORT")
-db_name = os.getenv("DB_NAME")
-google_api_key = os.getenv("GOOGLE_API_KEY")
+def get_config(key):
+    try:
+        value = st.secrets[key]
+    except Exception:
+        value = os.getenv(key)
 
-connection_string = f"postgresql+psycopg2://{db_user}:{db_password}@{db_host}:{db_port}/{db_name}"
+    if not value:
+        raise ValueError(f"Missing configuration: {key}")
+
+    return value
+
+
+db_user = get_config("DB_USER")
+db_password = quote_plus(get_config("DB_PASSWORD"))
+db_host = get_config("DB_HOST")
+db_port = get_config("DB_PORT")
+db_name = get_config("DB_NAME")
+google_api_key = get_config("GOOGLE_API_KEY")
+
+connection_string = (
+    f"postgresql+psycopg2://{db_user}:{db_password}"
+    f"@{db_host}:{db_port}/{db_name}"
+)
+
 engine = create_engine(connection_string)
+
 
 allowed_tables = [
     "ev_category_yearly", "ev_state_yearly", "ev_charging_stations",
@@ -341,6 +360,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+
 def render_auto_chart(df: pd.DataFrame):
     """Automatically select and display a suitable chart from SQL results."""
 
@@ -348,7 +368,6 @@ def render_auto_chart(df: pd.DataFrame):
         st.caption("Not enough data to generate a chart.")
         return
 
-    # Identify numeric, categorical and year/date columns
     numeric_cols = df.select_dtypes(include="number").columns.tolist()
 
     year_cols = [
@@ -363,7 +382,6 @@ def render_auto_chart(df: pd.DataFrame):
         if col not in year_cols
     ]
 
-    # Exclude year from numeric metrics
     metric_cols = [
         col for col in numeric_cols
         if str(col).lower() not in ["year"]
@@ -372,25 +390,24 @@ def render_auto_chart(df: pd.DataFrame):
     # 1. Year/date + numeric value → Line chart
     if year_cols and metric_cols:
         x_col = year_cols[0]
-    y_col = metric_cols[0]
+        y_col = metric_cols[0]
 
-    chart_df = df[[x_col, y_col]].dropna().sort_values(x_col)
+        chart_df = df[[x_col, y_col]].dropna().sort_values(x_col)
 
-    # Display years without comma formatting
-    if str(x_col).lower() == "year":
-        chart_df[x_col] = chart_df[x_col].astype(int).astype(str)
+        if str(x_col).lower() == "year":
+            chart_df[x_col] = chart_df[x_col].astype(int).astype(str)
 
-    if len(chart_df) >= 2:
-        st.subheader("Data Visualization")
-        st.caption(f"Line chart: {y_col} over {x_col}")
+        if len(chart_df) >= 2:
+            st.subheader("Data Visualization")
+            st.caption(f"Line chart: {y_col} over {x_col}")
 
-        st.line_chart(
-            chart_df,
-            x=x_col,
-            y=y_col,
-            use_container_width=True
-        )
-        return
+            st.line_chart(
+                chart_df,
+                x=x_col,
+                y=y_col,
+                use_container_width=True
+            )
+            return
 
     # 2. Category + percentage/share → Pie chart
     if category_cols and metric_cols:
@@ -439,26 +456,24 @@ def render_auto_chart(df: pd.DataFrame):
     # 3. Category + numeric value → Bar chart
     if category_cols and metric_cols:
         category_col = category_cols[0]
-    value_col = metric_cols[0]
+        value_col = metric_cols[0]
 
-    chart_df = df[[category_col, value_col]].dropna()
+        chart_df = df[[category_col, value_col]].dropna()
 
-    if not chart_df.empty:
+        if not chart_df.empty:
+            chart_df = chart_df.reset_index(drop=True)
 
-        # Preserve the order returned by SQL
-        chart_df = chart_df.reset_index(drop=True)
+            st.subheader("Data Visualization")
+            st.caption(f"Bar chart: {value_col} by {category_col}")
 
-        st.subheader("Data Visualization")
-        st.caption(f"Bar chart: {value_col} by {category_col}")
-
-        st.bar_chart(
-            chart_df,
-            x=category_col,
-            y=value_col,
-            sort=False,
-            use_container_width=True
-        )
-        return
+            st.bar_chart(
+                chart_df,
+                x=category_col,
+                y=value_col,
+                sort=False,
+                use_container_width=True
+            )
+            return
 
     # 4. Two numeric columns → Scatter chart
     if len(metric_cols) >= 2:
@@ -479,7 +494,11 @@ def render_auto_chart(df: pd.DataFrame):
             )
             return
 
-    st.caption("No suitable chart found for this query. Please refer to the result table.")
+    st.caption(
+        "No suitable chart found for this query. "
+        "Please refer to the result table."
+    )
+
 
 # Custom navigation — Ask the Data page only
 with st.sidebar:
@@ -531,11 +550,14 @@ if "question" not in st.session_state:
 if "chart_requested" not in st.session_state:
     st.session_state.chart_requested = False
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+image_path = BASE_DIR / "ev_photo.jpg"
+
 # ---- Hero ----
 render_hero(
     "India EV Adoption & Charging Gap",
     "Ask a question in plain English about India's EV adoption and charging infrastructure data.",
-    "ev_photo.jpg",
+    str(image_path),
 )
 
 # ---- Smart KPI Cards ----
