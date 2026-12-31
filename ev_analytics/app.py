@@ -10,7 +10,7 @@ st.set_page_config(
 
 def render_feature_card(icon, title, desc):
     st.markdown(f"""
-    <div style="background:#EAF6F0; border:1px solid #C9E6D7; border-radius:10px; padding:20px; min-height:150px;">
+    <div style="background:#EAF6F0; border:1px solid #C9E6D7; border-radius:10px; padding:20px; height:170px; display:flex; flex-direction:column; justify-content:flex-start;">
         <div style="font-size:28px; margin-bottom:8px;">{icon}</div>
         <div style="font-size:16px; font-weight:700; color:#1C2621; margin-bottom:6px;">{title}</div>
         <div style="font-size:13.5px; color:#5E6F67; line-height:1.4;">{desc}</div>
