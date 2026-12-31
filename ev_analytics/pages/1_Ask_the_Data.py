@@ -506,6 +506,11 @@ def render_auto_chart(df: pd.DataFrame):
         "Please refer to the result table."
     )
 
+st.markdown("""
+<style>
+[data-testid="stSidebarNav"] {display: none;}
+</style>
+""", unsafe_allow_html=True)
 
 # Custom navigation — Ask the Data page only
 with st.sidebar:
